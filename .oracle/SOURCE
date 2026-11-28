@@ -1,0 +1,4 @@
+upstream: https://github.com/itchyny/gojq
+commit: e808ed41f48a3922a03a8aee74e5b5ef13676fcb
+license: MIT
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
